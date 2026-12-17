@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TeamFlow
         **Team Project and Task Management.**
 
@@ -77,3 +78,6 @@
 
         ## Team contributions
         Add the real contributor names and the work each person performed.
+=======
+# teamflow
+>>>>>>> e57ee5de1ed92922203999fc0ca33bf1060a70df
